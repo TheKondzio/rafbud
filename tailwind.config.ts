@@ -5,7 +5,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // System kolorów marki ADMIC GARAGE — używaj TYCH tokenów zamiast np. bg-blue-600,
+        // System kolorów marki RAF-BUD — używaj TYCH tokenów zamiast np. bg-blue-600,
         // żeby zmiana koloru marki w jednym miejscu przełożyła się na całą stronę.
         ink: {
           950: "#0a0b0d", // tło główne (prawie czarne)
@@ -29,8 +29,8 @@ const config: Config = {
         },
       },
       fontFamily: {
-        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
-        display: ["var(--font-sora)", "system-ui", "sans-serif"],
+        sans: ["Inter", "system-ui", "sans-serif"],
+        display: ["Sora", "system-ui", "sans-serif"],
       },
       maxWidth: {
         container: "1280px",
